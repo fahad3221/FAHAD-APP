@@ -10,7 +10,7 @@ export default function ThankYouPage() {
   useEffect(() => {
     const timer = window.setTimeout(() => {
       router.push('/submissions')
-    }, 1800)
+    }, 10800)
 
     return () => window.clearTimeout(timer)
   }, [router])
